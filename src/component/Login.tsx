@@ -5,7 +5,7 @@ import {
   LoginButton,
   LoginMainContainer,
 } from '../assets/css/main';
-import LoginIcon from '../assets/img/paw.png';
+import { UserRound } from 'lucide-react';
 import { toast } from 'react-toastify';
 import { useNavigate } from 'react-router-dom';
 
@@ -36,7 +36,7 @@ export default function Login() {
           <div className="signup-note"><span aria-hidden="true">✦</span> Curious minds welcome.</div>
         </section>
         <form className="signup-card" onSubmit={onSubmit}>
-          <div className="signup-mark"><img src={LoginIcon} alt="" /></div>
+          <div className="signup-mark"><UserRound size={26} strokeWidth={1.8} aria-hidden="true" /></div>
           <div className="signup-card-kicker">LET’S GET STARTED</div>
           <LoginTitle>Create your player</LoginTitle>
           <p className="signup-card-copy">Choose a username to keep your quiz progress together.</p>
