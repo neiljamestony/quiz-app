@@ -1,7 +1,7 @@
 import styled from "styled-components";
 
 export const DashboardCard = styled.div({
-  minHeight: 500,
+  minHeight: 0,
   width: "100%",
   maxWidth: 560,
   margin: "0 auto",
