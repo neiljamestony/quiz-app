@@ -21,9 +21,9 @@ export default function Login() {
       return;
     }
     localStorage.setItem('uname', JSON.stringify(username));
-    toast.success(`Welcome ${username}`);
+    sessionStorage.setItem('welcomeUser', username);
     setUname('');
-    navigate('/');
+    navigate('/category');
   };
 
   return (

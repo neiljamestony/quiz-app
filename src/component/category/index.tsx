@@ -5,14 +5,31 @@ import {
 } from "../../assets/css/main";
 import CategoryItem from "./CategoryItem";
 import { useAppSelector } from "../../redux/store";
+import { useEffect, useState } from "react";
 
 export default function Category() {
   const { categories } = useAppSelector((state) => state.questionState);
   const completedCount = categories.filter((category) => category.passed).length;
+  const [welcomeUser, setWelcomeUser] = useState("");
+
+  useEffect(() => {
+    const username = sessionStorage.getItem("welcomeUser");
+    if (username) {
+      setWelcomeUser(username);
+      sessionStorage.removeItem("welcomeUser");
+    }
+  }, []);
 
   return (
     <CategoryCard>
       <div className="category-layout">
+        {welcomeUser && (
+          <div className="welcome-banner" role="status">
+            <span className="welcome-banner-icon" aria-hidden="true">✦</span>
+            <div><strong>Welcome, {welcomeUser}!</strong><span>Your quiz corner is ready. Pick a topic to begin.</span></div>
+            <button type="button" aria-label="Dismiss welcome message" onClick={() => setWelcomeUser("")}>×</button>
+          </div>
+        )}
         <header className="category-intro">
           <div className="category-eyebrow"><span className="category-eyebrow-dot" /> DAILY QUIZ</div>
           <h1>Choose your<br /><span>next challenge.</span></h1>

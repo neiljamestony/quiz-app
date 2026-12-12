@@ -262,3 +262,44 @@
   .result-illustration { width: 96px; height: 96px; }
   .result-score { font-size: 42px; }
 }
+
+.welcome-banner {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 30px;
+  padding: 14px 16px;
+  border: 1px solid #dce9d6;
+  border-radius: 16px;
+  background: linear-gradient(110deg, #edf5e9, #f8faf5);
+  color: #35583a;
+  animation: welcome-in .35s ease both;
+}
+.welcome-banner-icon {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #dcebd6;
+  color: #568054;
+  font-size: 19px;
+}
+.welcome-banner div { display: grid; gap: 2px; }
+.welcome-banner strong { font-size: 14px; }
+.welcome-banner div span { color: #718271; font-size: 12px; }
+.welcome-banner button {
+  margin-left: auto;
+  padding: 3px 8px;
+  border: 0;
+  background: transparent;
+  color: #788a77;
+  font-size: 22px;
+  line-height: 1;
+}
+@keyframes welcome-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 600px) {
+  .welcome-banner { align-items: flex-start; margin-bottom: 24px; }
+  .welcome-banner div span { line-height: 1.45; }
+}
