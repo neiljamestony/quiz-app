@@ -1,29 +1,27 @@
 import styled from "styled-components";
 
 export const DashboardCard = styled.div({
-  height: "500px",
-  width: "500px",
+  minHeight: 500,
+  width: "100%",
+  maxWidth: 560,
+  margin: "0 auto",
+  boxSizing: "border-box",
   display: "block",
-  alignContent: "center",
-  justifyContent: "center",
-  boxShadow: "4px 4px 20px 0px #0000003d",
-  borderRadius: 8,
-  padding: 2,
+  boxShadow: "0 24px 64px #263f2b16",
+  border: "1px solid #ffffff",
+  borderRadius: 24,
+  padding: "30px 34px",
   backgroundColor: "#fff",
-  color: "#7882A4",
+  color: "#263b2b",
   position: "relative",
   fontFamily: "Poppins",
 });
 
 export const CategoryCard = styled.div({
-  height: "400px",
-  width: "800px",
-  display: "block",
-  alignContent: "center",
-  justifyContent: "center",
-  padding: 2,
-  color: "#fff",
-  position: "relative",
+  minHeight: "100vh",
+  width: "100%",
+  color: "#243c2c",
+  background: "#f5f4ef",
   fontFamily: "Poppins",
 });
 
@@ -43,80 +41,94 @@ export const LoginCard = styled.div({
 });
 
 export const QuestionContainer = styled.div({
-  minHeight: 170,
+  minHeight: 132,
   lineBreak: "normal",
   display: "flex",
-  justifyContent: "center",
   alignItems: "center",
-  backgroundColor: '#fff'
+  color: "#263b2b",
+  fontSize: 23,
+  lineHeight: 1.4,
+  fontWeight: 700,
+  backgroundColor: "#fff",
 });
 
 export const OptionsContainer = styled.div({
-  height: 230,
-  padding: 5,
-  backgroundColor: '#fff'
+  minHeight: 206,
+  padding: "4px 0",
+  backgroundColor: "#fff",
 });
 
 export const OptionAnswer = styled.div({
-  height: 37.5,
+  minHeight: 48,
   display: "flex",
-  paddingLeft: 10,
+  padding: "8px 12px",
   alignItems: "center",
   textAlign: "left",
-  gap: 10,
-  margin: 10,
+  gap: 12,
+  margin: "8px 0",
+  border: "1px solid #e6ebe3",
+  borderRadius: 12,
+  color: "#536355",
   cursor: "pointer",
-  "&:hover": {
-    border: "0.5px solid #fff",
-    background: "#ab3cfc !important",
-    color: "#fff !important",
-  },
+  transition: "all .18s ease",
+  "&:hover": { borderColor: "#92aa88", background: "#f7faf5" },
 });
 
 export const NextButton = styled.button({
-  marginTop: 10,
-  width: "50%",
-  backgroundColor: "#ab3cfc",
+  marginTop: 8,
+  width: "100%",
+  minHeight: 48,
+  padding: "0 16px",
+  border: 0,
+  borderRadius: 12,
+  backgroundColor: "#315c3b",
   cursor: "pointer",
   color: "#fff",
-  "&:disabled": {
-    backgroundColor: "#7c589a",
-    color: "#fff",
-    cursor: "not-allowed",
-  },
+  fontWeight: 700,
+  "&:hover:not(:disabled)": { backgroundColor: "#254b2f" },
+  "&:disabled": { backgroundColor: "#e1e7de", color: "#99a397", cursor: "not-allowed" },
 });
 
 export const RoundContainer = styled.div({
-  width: "485px",
-  padding: 10,
-  marginBottom: 3,
+  width: "100%",
+  maxWidth: 560,
+  boxSizing: "border-box",
+  padding: "14px 4px",
+  margin: "0 auto 8px",
   display: "flex",
   justifyContent: "center",
   alignItems: "center",
-  gap: 10,
+  gap: 8,
 });
 
 export const RoundItem = styled.div({
-  height: 40,
-  width: 40,
-  backgroundColor: "#f0f0f0",
+  height: 32,
+  width: 32,
+  flex: "0 0 32px",
+  backgroundColor: "#edf0ea",
+  color: "#7d897c",
   display: "flex",
   justifyContent: "center",
   alignItems: "center",
-  borderRadius: 10,
-  border: "0.5px solid #949292",
+  borderRadius: "50%",
+  fontSize: 11,
+  fontWeight: 700,
 });
 
 export const MessageContainer = styled.div({
-  display: "block",
+  minHeight: 430,
+  display: "flex",
+  flexDirection: "column",
+  alignItems: "center",
   justifyContent: "center",
-  alignContent: "center",
-  marginTop: 100,
+  textAlign: "center",
+  position: "relative",
   backgroundColor: "#fff",
 });
 
 export const MessageBox = styled.div({
-  fontSize: 30,
+  fontSize: 23,
+  fontWeight: 700,
 });
 
 export const LoginTitle = styled.div({
@@ -167,55 +179,76 @@ export const LoginBody = styled.div({
 });
 
 export const CategoryHeader = styled.div({
-  fontSize: 45,
-  marginTop: 5,
-  height: 50,
-  color: "black",
+  fontSize: 40,
+  color: "#203b29",
+  fontWeight: 700,
   fontFamily: "Poppins",
 });
 
 export const CategoryItemContainer = styled.div({
-  height: 150,
-  textAlign: "center",
-  width: "90%",
-  fontSize: 20,
-  backgroundColor: "#7c589a",
-  boxShadow: "4px 4px 20px 0px #0000003d",
+  minHeight: 220,
+  width: "100%",
+  padding: 22,
+  textAlign: "left",
+  color: "#263b2b",
+  background: "#fff",
+  border: "1px solid #e7ebe3",
+  boxShadow: "0 10px 28px #233b2810",
   display: "flex",
-  justifyContent: "center",
-  alignItems: "center",
-  borderRadius: 8,
+  borderRadius: 20,
+  overflow: "hidden",
+  transition: "transform .2s ease, box-shadow .2s ease, border-color .2s ease",
+  cursor: "pointer",
+  "&:hover": { cursor: "pointer", transform: "translateY(-4px)", borderColor: "var(--category-accent)", boxShadow: "0 18px 36px #233b2820" },
+  "&:focus-visible": { outline: "3px solid #72956e", outlineOffset: 3 },
+  "&.is-completed": { background: "#f4f6f1", cursor: "default" },
+  "&.is-completed:hover": { cursor: "default" },
 });
 
 export const CategoryBody = styled.div({
-  display: "flex",
-  justifyContent: "space-evenly",
-  alignItems: "center",
-  gap: 5,
+  display: "grid",
+  gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 230px), 1fr))",
+  alignItems: "stretch",
+  gap: 18,
   width: "100%",
-  height: 330,
 });
 
 export const MessageSubContainer = styled.div({
-  height: 320,
+  width: "100%",
+  display: "flex",
+  flexDirection: "column",
+  alignItems: "center",
 });
 
 export const TakeAnotherQuiz = styled.button({
-  padding: 10,
+  padding: "14px 18px",
   color: "#fff",
-  backgroundColor: "#ab3cfc",
-  width: "50%",
+  backgroundColor: "#315c3b",
+  width: "100%",
+  border: 0,
+  borderRadius: 12,
+  fontWeight: 700,
 });
 
 export const Passed = styled.span({
-  fontSize: 20,
-  color: "#fff",
-  textAlign: "center",
+  display: "inline-flex",
+  alignItems: "center",
+  gap: 5,
+  padding: "6px 9px",
+  borderRadius: 999,
+  background: "#e8f1e5",
+  color: "#4d744e",
+  fontSize: 10,
+  fontWeight: 700,
+  textTransform: "uppercase",
+  letterSpacing: ".06em",
 });
 
 export const CategoryItemTitle = styled.div({
-  color: "#fff",
-  fontSize: 20,
+  color: "#263b2b",
+  fontSize: 22,
+  fontWeight: 700,
+  lineHeight: 1.2,
   fontFamily: "Poppins",
 });
 
@@ -228,6 +261,7 @@ export const LinearTimerContainer = styled.div({
   borderRadius: "5px",
   backgroundColor: "#ccc",
   marginTop: -29,
+  
 });
 
 export const LinearTimerBar = styled.div({
@@ -238,9 +272,13 @@ export const LinearTimerBar = styled.div({
 });
 
 export const LoginMainContainer = styled.div({
+  minHeight: "100vh",
+  width: "100%",
   display: "flex",
-  alignContent: "center",
   justifyContent: "center",
+  alignItems: "stretch",
+  background: "#f5f4ef",
+  position: "relative",
 });
 
 export const LoginHeaderTitle = styled.div({

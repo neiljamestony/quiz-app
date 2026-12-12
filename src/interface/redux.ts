@@ -48,7 +48,7 @@ export const shuffle_string = (array: stringArr) => {
 };
 export interface CategoryItemInterface {
   questions: QuestionsInterface[];
-  icon: string;
+  icon: import("react").ComponentType<import("lucide-react").LucideProps>;
   title: string;
   isPassed?: boolean;
   key: number;
@@ -63,7 +63,7 @@ export interface GetQuestionInterface {
 export interface CategoryInterface {
   category: string;
   questions: QuestionsInterface[];
-  icon: string;
+  icon: import("react").ComponentType<import("lucide-react").LucideProps>;
   passed?: boolean;
   backgroundColor: string;
 }

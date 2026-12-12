@@ -17,11 +17,11 @@ const LinearTimer = () => {
     };
   }, [timer]);
 
-  const progress = (timer * 100) / 10;
+  const progress = Math.max(0, Math.min(100, (timer * 100) / 10));
 
   return (
-    <LinearTimerContainer>
-      <LinearTimerBar style={{ width: `${progress}%` }}></LinearTimerBar>
+    <LinearTimerContainer className={timer <= 3 ? "quiz-timer is-low" : "quiz-timer"}>
+      <LinearTimerBar style={{ width: `${progress}%` }} />
     </LinearTimerContainer>
   );
 };

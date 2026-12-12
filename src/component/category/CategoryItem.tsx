@@ -2,7 +2,7 @@ import { FC, useEffect } from 'react';
 import {
   CategoryItemContainer,
   Passed,
-  CategoryItemTitle
+  CategoryItemTitle,
 } from '../../assets/css/main';
 import { CategoryItemInterface } from '../../interface/redux';
 import { useAppDispatch } from '../../redux/store';
@@ -30,15 +30,37 @@ const CategoryItem: FC<CategoryItemInterface> = ({
     if (!uname.length) return navigate('/createAccount');
   }, [uname]);
 
+  const Icon = icon;
+
   return (
     <CategoryItemContainer
-      style={{
-        cursor: isPassed ? 'not-allowed' : 'pointer',
-        backgroundColor: backgroundColor
+      role="button"
+      tabIndex={isPassed ? -1 : 0}
+      aria-disabled={isPassed}
+      onClick={() => !isPassed && validateCategory(questions)}
+      onKeyDown={(event) => {
+        if (!isPassed && (event.key === 'Enter' || event.key === ' ')) {
+          event.preventDefault();
+          validateCategory(questions);
+        }
       }}
-      onClick={() => (isPassed ? '' : validateCategory(questions))}
+      className={`category-card${isPassed ? ' is-completed' : ''}`}
+      style={{ '--category-accent': backgroundColor } as React.CSSProperties}
     >
-      {isPassed ? <Passed>COMPLETED</Passed> : <img src={icon} alt={`${icon}`} height={50} />}
+      <div className="category-item-content">
+        <div className="category-card-topline">
+          <div className="category-item-icon"><Icon size={28} strokeWidth={1.8} aria-hidden="true" /></div>
+          {isPassed && <Passed><span aria-hidden="true">✓</span> Completed</Passed>}
+        </div>
+        <div className="category-card-copy">
+          <CategoryItemTitle>{title}</CategoryItemTitle>
+          <span className="category-item-meta">{questions.length} questions <span aria-hidden="true">·</span> Quick quiz</span>
+        </div>
+        <span className="category-item-action">
+          {isPassed ? 'Play again' : 'Explore topic'}
+          <span className="category-action-arrow" aria-hidden="true">↗</span>
+        </span>
+      </div>
     </CategoryItemContainer>
   );
 };

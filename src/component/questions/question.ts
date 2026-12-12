@@ -1,7 +1,5 @@
 import { QuestionsInterface, CategoryInterface } from "../../interface/redux";
-import ScienceIcon from "../../assets/img/react.png";
-import AnimalsIcon from "../../assets/img/paw.png";
-import PHHistoryIcon from "../../assets/img/time-past.png";
+import { PawPrint, Landmark, FlaskConical, Map, Telescope, BookOpen, Music2, Utensils } from "lucide-react";
 export const questionsArr: QuestionsInterface[] = [
   {
     question: `Which author wrote 'Coraline'?`,
@@ -350,26 +348,126 @@ export const Science: QuestionsInterface[] = [
   },
 ];
 
+const Geography: QuestionsInterface[] = [
+  { question: "What is the capital of Japan?", answer: "Tokyo", options: ["Tokyo", "Kyoto", "Osaka", "Sapporo"], status: "pending", isCorrect: false },
+  { question: "Which is the largest ocean on Earth?", answer: "Pacific Ocean", options: ["Pacific Ocean", "Atlantic Ocean", "Indian Ocean", "Arctic Ocean"], status: "pending", isCorrect: false },
+  { question: "Which country is home to the city of Marrakech?", answer: "Morocco", options: ["Morocco", "Egypt", "Turkey", "Tunisia"], status: "pending", isCorrect: false },
+  { question: "What is the longest river in South America?", answer: "Amazon River", options: ["Amazon River", "Orinoco River", "Paraná River", "São Francisco River"], status: "pending", isCorrect: false },
+  { question: "Which continent is the Sahara Desert in?", answer: "Africa", options: ["Africa", "Asia", "South America", "Australia"], status: "pending", isCorrect: false },
+  { question: "What is the capital of Canada?", answer: "Ottawa", options: ["Ottawa", "Toronto", "Vancouver", "Montreal"], status: "pending", isCorrect: false },
+  { question: "Mount Fuji is located in which country?", answer: "Japan", options: ["Japan", "China", "South Korea", "Thailand"], status: "pending", isCorrect: false },
+  { question: "Which European country is shaped like a boot?", answer: "Italy", options: ["Italy", "Greece", "Portugal", "Croatia"], status: "pending", isCorrect: false },
+  { question: "What is the smallest independent country by area?", answer: "Vatican City", options: ["Vatican City", "Monaco", "San Marino", "Liechtenstein"], status: "pending", isCorrect: false },
+  { question: "Which US state is known as the Aloha State?", answer: "Hawaii", options: ["Hawaii", "Alaska", "Florida", "California"], status: "pending", isCorrect: false },
+];
+
+const Space: QuestionsInterface[] = [
+  { question: "Which planet is known as the Red Planet?", answer: "Mars", options: ["Mars", "Venus", "Mercury", "Jupiter"], status: "pending", isCorrect: false },
+  { question: "What is the largest planet in our solar system?", answer: "Jupiter", options: ["Jupiter", "Saturn", "Neptune", "Earth"], status: "pending", isCorrect: false },
+  { question: "Which star is at the center of our solar system?", answer: "The Sun", options: ["The Sun", "Sirius", "Polaris", "Proxima Centauri"], status: "pending", isCorrect: false },
+  { question: "What is Earth's natural satellite?", answer: "The Moon", options: ["The Moon", "Phobos", "Titan", "Europa"], status: "pending", isCorrect: false },
+  { question: "Which planet has the most prominent ring system?", answer: "Saturn", options: ["Saturn", "Mars", "Earth", "Mercury"], status: "pending", isCorrect: false },
+  { question: "What force keeps planets in orbit around the Sun?", answer: "Gravity", options: ["Gravity", "Magnetism", "Friction", "Electricity"], status: "pending", isCorrect: false },
+  { question: "Which planet is famous for its Great Red Spot?", answer: "Jupiter", options: ["Jupiter", "Neptune", "Venus", "Uranus"], status: "pending", isCorrect: false },
+  { question: "What is the name of our galaxy?", answer: "The Milky Way", options: ["The Milky Way", "Andromeda", "Whirlpool", "Sombrero"], status: "pending", isCorrect: false },
+  { question: "Which planet is closest to the Sun?", answer: "Mercury", options: ["Mercury", "Venus", "Earth", "Mars"], status: "pending", isCorrect: false },
+  { question: "What do astronauts wear to protect themselves in space?", answer: "A spacesuit", options: ["A spacesuit", "A diving suit", "A flight suit", "A lab coat"], status: "pending", isCorrect: false },
+];
+
+const Literature: QuestionsInterface[] = [
+  { question: "Who wrote the Harry Potter series?", answer: "J. K. Rowling", options: ["J. K. Rowling", "C. S. Lewis", "Suzanne Collins", "Roald Dahl"], status: "pending", isCorrect: false },
+  { question: "Who created the fictional detective Sherlock Holmes?", answer: "Arthur Conan Doyle", options: ["Arthur Conan Doyle", "Agatha Christie", "Charles Dickens", "Edgar Allan Poe"], status: "pending", isCorrect: false },
+  { question: "Who wrote the play Romeo and Juliet?", answer: "William Shakespeare", options: ["William Shakespeare", "Oscar Wilde", "Jane Austen", "George Orwell"], status: "pending", isCorrect: false },
+  { question: "What is the name of the whale in Moby-Dick?", answer: "Moby Dick", options: ["Moby Dick", "Bluebell", "White Fang", "Nautilus"], status: "pending", isCorrect: false },
+  { question: "Who wrote The Hobbit?", answer: "J. R. R. Tolkien", options: ["J. R. R. Tolkien", "C. S. Lewis", "J. K. Rowling", "Philip Pullman"], status: "pending", isCorrect: false },
+  { question: "In which novel would you find the character Atticus Finch?", answer: "To Kill a Mockingbird", options: ["To Kill a Mockingbird", "The Great Gatsby", "Of Mice and Men", "Little Women"], status: "pending", isCorrect: false },
+  { question: "Who wrote Pride and Prejudice?", answer: "Jane Austen", options: ["Jane Austen", "Emily Brontë", "Mary Shelley", "Virginia Woolf"], status: "pending", isCorrect: false },
+  { question: "What is the name of the boy who never grows up in J. M. Barrie's story?", answer: "Peter Pan", options: ["Peter Pan", "Tom Sawyer", "Oliver Twist", "Wendy Darling"], status: "pending", isCorrect: false },
+  { question: "Who wrote the dystopian novel 1984?", answer: "George Orwell", options: ["George Orwell", "Aldous Huxley", "Ray Bradbury", "H. G. Wells"], status: "pending", isCorrect: false },
+  { question: "Which author created the land of Narnia?", answer: "C. S. Lewis", options: ["C. S. Lewis", "J. R. R. Tolkien", "Lewis Carroll", "Roald Dahl"], status: "pending", isCorrect: false },
+];
+
+const Music: QuestionsInterface[] = [
+  { question: "How many strings does a standard violin have?", answer: "Four", options: ["Four", "Three", "Five", "Six"], status: "pending", isCorrect: false },
+  { question: "Which instrument has 88 keys on a standard model?", answer: "Piano", options: ["Piano", "Harp", "Accordion", "Organ"], status: "pending", isCorrect: false },
+  { question: "Which family of instruments does the trumpet belong to?", answer: "Brass", options: ["Brass", "Woodwind", "String", "Percussion"], status: "pending", isCorrect: false },
+  { question: "How many beats does a whole note usually receive in 4/4 time?", answer: "Four", options: ["Four", "Two", "One", "Eight"], status: "pending", isCorrect: false },
+  { question: "Which composer wrote the Moonlight Sonata?", answer: "Ludwig van Beethoven", options: ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Johann Sebastian Bach", "Frédéric Chopin"], status: "pending", isCorrect: false },
+  { question: "What is the lowest standard male singing voice?", answer: "Bass", options: ["Bass", "Tenor", "Baritone", "Alto"], status: "pending", isCorrect: false },
+  { question: "Which instrument is played with a bow?", answer: "Cello", options: ["Cello", "Flute", "Trumpet", "Drum kit"], status: "pending", isCorrect: false },
+  { question: "What does a conductor lead?", answer: "An ensemble of musicians", options: ["An ensemble of musicians", "A dance class", "A recording studio", "A choir audience"], status: "pending", isCorrect: false },
+  { question: "Which symbol raises a note by one semitone?", answer: "Sharp", options: ["Sharp", "Flat", "Natural", "Rest"], status: "pending", isCorrect: false },
+  { question: "Which instrument is commonly associated with the Scottish Highlands?", answer: "Bagpipes", options: ["Bagpipes", "Oboe", "Sitar", "Trombone"], status: "pending", isCorrect: false },
+];
+
+const Food: QuestionsInterface[] = [
+  { question: "Which grain is traditionally used to make risotto?", answer: "Rice", options: ["Rice", "Barley", "Quinoa", "Couscous"], status: "pending", isCorrect: false },
+  { question: "What is the main ingredient in guacamole?", answer: "Avocado", options: ["Avocado", "Cucumber", "Green peas", "Zucchini"], status: "pending", isCorrect: false },
+  { question: "Tofu is made from which bean?", answer: "Soybean", options: ["Soybean", "Chickpea", "Kidney bean", "Lentil"], status: "pending", isCorrect: false },
+  { question: "Which herb is traditionally used to make pesto alla genovese?", answer: "Basil", options: ["Basil", "Parsley", "Mint", "Coriander"], status: "pending", isCorrect: false },
+  { question: "What is the main ingredient in hummus?", answer: "Chickpeas", options: ["Chickpeas", "Lentils", "Black beans", "Peanuts"], status: "pending", isCorrect: false },
+  { question: "Which country is widely associated with paella?", answer: "Spain", options: ["Spain", "Portugal", "Italy", "Greece"], status: "pending", isCorrect: false },
+  { question: "What type of pastry is used for a classic croissant?", answer: "Laminated yeast dough", options: ["Laminated yeast dough", "Shortcrust pastry", "Choux pastry", "Filo pastry"], status: "pending", isCorrect: false },
+  { question: "Which spice gives many curry dishes a bright yellow color?", answer: "Turmeric", options: ["Turmeric", "Cinnamon", "Paprika", "Nutmeg"], status: "pending", isCorrect: false },
+  { question: "What is the primary ingredient in traditional miso paste?", answer: "Fermented soybeans", options: ["Fermented soybeans", "Rice flour", "Seaweed", "Sesame seeds"], status: "pending", isCorrect: false },
+  { question: "Which fruit is dried to make a prune?", answer: "Plum", options: ["Plum", "Apricot", "Date", "Fig"], status: "pending", isCorrect: false },
+];
+
 export const categories: CategoryInterface[] = [
   {
     category: "Animals",
     questions: Animals,
-    icon: AnimalsIcon,
+    icon: PawPrint,
     passed: false,
     backgroundColor: '#FF0000'
   },
   {
     category: "Philippine History",
     questions: PhilippineHistory,
-    icon: PHHistoryIcon,
+    icon: Landmark,
     passed: false,
     backgroundColor: '#1cb044'
   },
   {
     category: "Science",
     questions: Science,
-    icon: ScienceIcon,
+    icon: FlaskConical,
     passed: false,
     backgroundColor: '#0000FF'
+  },
+  {
+    category: "Geography",
+    questions: Geography,
+    icon: Map,
+    passed: false,
+    backgroundColor: '#2f855a'
+  },
+  {
+    category: "Space",
+    questions: Space,
+    icon: Telescope,
+    passed: false,
+    backgroundColor: '#5b6abf'
+  },
+  {
+    category: "Literature",
+    questions: Literature,
+    icon: BookOpen,
+    passed: false,
+    backgroundColor: '#b7793e'
+  },
+  {
+    category: "Music",
+    questions: Music,
+    icon: Music2,
+    passed: false,
+    backgroundColor: '#a34f78'
+  },
+  {
+    category: "Food",
+    questions: Food,
+    icon: Utensils,
+    passed: false,
+    backgroundColor: '#d97735'
   },
 ];

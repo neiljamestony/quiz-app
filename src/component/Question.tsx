@@ -55,6 +55,10 @@ const Question = () => {
   return (
     <>
       <Timer />
+      <div className="quiz-question-heading">
+        <span className="quiz-question-label">QUESTION {questionIndex + 1}</span>
+        <span className="quiz-timer-value">{Math.max(timer, 0)}<small> sec</small></span>
+      </div>
       <QuestionContainer>
         {questions.length && questions[questionIndex].question}
       </QuestionContainer>
@@ -63,13 +67,20 @@ const Question = () => {
           return (
             <OptionAnswer
               key={key}
-              style={{
-                backgroundColor: option === answer ? "#ab3cfc" : "#7c589a",
-                color: "#fff",
+              className={`quiz-answer${option === answer ? " is-selected" : ""}`}
+              role="button"
+              tabIndex={0}
+              onKeyDown={(event) => {
+                if (event.key === "Enter" || event.key === " ") {
+                  event.preventDefault();
+                  dispatch(getAnswer(option));
+                }
               }}
               onClick={() => dispatch(getAnswer(option))}
             >
-              {option}
+              <span className="quiz-answer-marker" aria-hidden="true">{String.fromCharCode(65 + key)}</span>
+              <span>{option}</span>
+              {option === answer && <span className="quiz-answer-check" aria-hidden="true">✓</span>}
             </OptionAnswer>
           );
         })}

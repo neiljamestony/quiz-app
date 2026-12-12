@@ -18,11 +18,14 @@ export default function Dashboard() {
   }, [uname]);
 
   return (
-    <>
-      <Round />
-      <DashboardCard>
-        {isDone ? <Message score={score} /> : <Question />}
-      </DashboardCard>
-    </>
+    <main className="quiz-page">
+      <div className="quiz-shell">
+        <div className="quiz-topline"><span className="quiz-brand-mark">✦</span><span>DAILY QUIZ</span></div>
+        <Round />
+        <DashboardCard>
+          {isDone ? <Message score={score} /> : <Question />}
+        </DashboardCard>
+      </div>
+    </main>
   );
 }

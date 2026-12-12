@@ -14,26 +14,29 @@ import { resetRound } from "../redux/reducer/QuestionSlice";
 const Message: React.FC<MessageInterface> = ({ score }) => {
   const dispatch = useAppDispatch();
   const onTakeAnotherQuiz = () => dispatch(resetRound([]));
+  const isGreat = score > 5;
   return (
-    <MessageContainer>
-      <MessageSubContainer>
-        <MessageBox>
-          Your score is {score},{" "}
-          <span style={{ color: "#33de61" }}>
-            {score <= 5 ? "Better luck next time!" : "You did a Great job!"}
-          </span>
-        </MessageBox>
+    <MessageContainer className="result-view">
+      <div className="result-confetti" aria-hidden="true">✦</div>
+      <MessageSubContainer className="result-content">
+        <div className="result-eyebrow">QUIZ COMPLETE</div>
         <img
-          src={score <= 5 ? GoodJob : Great}
-          alt="good-job"
-          height={170}
-          style={{ marginTop: 20 }}
+          src={isGreat ? Great : GoodJob}
+          alt=""
+          className="result-illustration"
         />
+        <div className="result-score-label">YOUR SCORE</div>
+        <div className="result-score"><span>{score}</span><small> / {10}</small></div>
+        <MessageBox className="result-message">
+          {isGreat ? "You did a great job!" : "Keep learning, you're getting there!"}
+        </MessageBox>
+        <p className="result-subtitle">Every round is a chance to get better. Ready for another?</p>
       </MessageSubContainer>
-      <TakeAnotherQuiz onClick={onTakeAnotherQuiz}>
-        Take another quiz
+      <TakeAnotherQuiz className="result-button" onClick={onTakeAnotherQuiz}>
+        Take another quiz <span aria-hidden="true">→</span>
       </TakeAnotherQuiz>
     </MessageContainer>
+
   );
 };
 
