@@ -22,7 +22,7 @@ export default function Dashboard() {
       <div className="quiz-shell">
         <div className="quiz-topline"><span className="quiz-brand-mark">✦</span><span>DAILY QUIZ</span></div>
         <Round />
-        <DashboardCard>
+        <DashboardCard className="quiz-card">
           {isDone ? <Message score={score} /> : <Question />}
         </DashboardCard>
       </div>

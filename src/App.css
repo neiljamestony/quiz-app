@@ -241,6 +241,11 @@
   .quiz-shell > div:first-child { flex: 0 0 auto; }
   .quiz-shell > div:nth-child(2) { flex: 0 0 auto; padding-top: 10px; padding-bottom: 10px; }
   .quiz-shell > div:last-child { flex: 0 0 auto; }
+  .quiz-card { min-height: 0 !important; padding: 18px 20px !important; }
+  .quiz-question { min-height: 92px !important; font-size: 19px !important; }
+  .quiz-options { min-height: 0 !important; padding: 0 !important; }
+  .quiz-answer { min-height: 42px !important; margin: 5px 0 !important; padding: 6px 9px !important; }
+  .quiz-answer-marker { width: 24px; height: 24px; flex-basis: 24px; }
   .quiz-rounds { gap: 6px; }
   .quiz-round-item { width: 28px !important; height: 28px !important; flex-basis: 28px !important; font-size: 10px; }
   .quiz-shell { width: 100%; }
@@ -313,6 +318,9 @@
   .quiz-question-heading { margin-bottom: 0; }
 }
 @media (max-height: 760px) and (max-width: 520px) {
-  .quiz-page { align-items: flex-start; }
-  .quiz-shell > div:last-child { padding-top: 14px; padding-bottom: 14px; }
+  .quiz-page { align-items: flex-start; padding-top: 8px; padding-bottom: 10px; }
+  .quiz-card { padding-top: 12px !important; padding-bottom: 12px !important; }
+  .quiz-rounds { padding-top: 6px !important; padding-bottom: 6px !important; }
+  .quiz-question { min-height: 76px !important; font-size: 17px !important; }
+  .quiz-answer { min-height: 38px !important; margin: 4px 0 !important; }
 }

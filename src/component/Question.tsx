@@ -59,10 +59,10 @@ const Question = () => {
         <span className="quiz-question-label">QUESTION {questionIndex + 1}</span>
         <span className="quiz-timer-value">{Math.max(timer, 0)}<small> sec</small></span>
       </div>
-      <QuestionContainer>
+      <QuestionContainer className="quiz-question">
         {questions.length && questions[questionIndex].question}
       </QuestionContainer>
-      <OptionsContainer>
+      <OptionsContainer className="quiz-options">
         {optionArr?.map((option, key) => {
           return (
             <OptionAnswer
