@@ -5,7 +5,7 @@ import {
   LoginButton,
   LoginMainContainer,
 } from '../assets/css/main';
-import { UserRound } from 'lucide-react';
+import { UserRound, Sparkles } from 'lucide-react';
 import { toast } from 'react-toastify';
 import { useNavigate } from 'react-router-dom';
 
@@ -30,7 +30,7 @@ export default function Login() {
     <LoginMainContainer>
       <div className="signup-layout">
         <section className="signup-intro">
-          <div className="signup-eyebrow"><span className="signup-dot" /> YOUR DAILY BRAIN BREAK</div>
+          <div className="signup-eyebrow"><Sparkles size={15} aria-hidden="true" /> QUICKQUEST · YOUR DAILY BRAIN BREAK</div>
           <h1>Make a little<br /><span>room for fun.</span></h1>
           <p>Pick a name, jump into a quiz, and see what you know. Your next favorite five minutes starts here.</p>
           <div className="signup-note"><span aria-hidden="true">✦</span> Curious minds welcome.</div>

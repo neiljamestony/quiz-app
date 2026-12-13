@@ -6,6 +6,7 @@ import {
 import CategoryItem from "./CategoryItem";
 import { useAppSelector } from "../../redux/store";
 import { useEffect, useState } from "react";
+import { Sparkles } from "lucide-react";
 
 export default function Category() {
   const { categories } = useAppSelector((state) => state.questionState);
@@ -25,13 +26,13 @@ export default function Category() {
       <div className="category-layout">
         {welcomeUser && (
           <div className="welcome-banner" role="status">
-            <span className="welcome-banner-icon" aria-hidden="true">✦</span>
+            <span className="welcome-banner-icon" aria-hidden="true"><Sparkles size={18} /></span>
             <div><strong>Welcome, {welcomeUser}!</strong><span>Your quiz corner is ready. Pick a topic to begin.</span></div>
             <button type="button" aria-label="Dismiss welcome message" onClick={() => setWelcomeUser("")}>×</button>
           </div>
         )}
         <header className="category-intro">
-          <div className="category-eyebrow"><span className="category-eyebrow-dot" /> DAILY QUIZ</div>
+          <div className="category-eyebrow"><Sparkles className="category-brand-icon" size={15} aria-hidden="true" /> QUICKQUEST</div>
           <h1>Choose your<br /><span>next challenge.</span></h1>
           <p>Pick a topic that sparks your curiosity. Every round is a fresh chance to learn something new.</p>
         </header>
