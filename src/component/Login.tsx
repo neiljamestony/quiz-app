@@ -30,9 +30,9 @@ export default function Login() {
     <LoginMainContainer>
       <div className="signup-layout">
         <section className="signup-intro">
-          <div className="signup-eyebrow"><Sparkles size={15} aria-hidden="true" /> QUICKQUEST · YOUR DAILY BRAIN BREAK</div>
-          <h1>Make a little<br /><span>room for fun.</span></h1>
-          <p>Pick a name, jump into a quiz, and see what you know. Your next favorite five minutes starts here.</p>
+          <div className="signup-eyebrow"><Sparkles size={15} aria-hidden="true" /> TRIVIAFERN · YOUR DAILY BRAIN BREAK</div>
+          <h1>Welcome to<br /><span>TriviaFern.</span></h1>
+          <p>Choose a username, pick a topic, and jump into a quick daily quiz. Your next favorite five minutes starts here.</p>
           <div className="signup-note"><span aria-hidden="true">✦</span> Curious minds welcome.</div>
         </section>
         <form className="signup-card" onSubmit={onSubmit}>

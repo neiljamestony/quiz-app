@@ -32,7 +32,7 @@ export default function Category() {
           </div>
         )}
         <header className="category-intro">
-          <div className="category-eyebrow"><Sparkles className="category-brand-icon" size={15} aria-hidden="true" /> QUICKQUEST</div>
+          <div className="category-eyebrow"><Sparkles className="category-brand-icon" size={15} aria-hidden="true" /> TRIVIAFERN</div>
           <h1>Choose your<br /><span>next challenge.</span></h1>
           <p>Pick a topic that sparks your curiosity. Every round is a fresh chance to learn something new.</p>
         </header>

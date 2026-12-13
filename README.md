@@ -1,2 +1,2 @@
-# quiz-app
-Simple Quiz App using ReactJS, Typescript, and Redux Toolkit
+# TriviaFern
+A friendly daily quiz app built with React, TypeScript, and Redux Toolkit.

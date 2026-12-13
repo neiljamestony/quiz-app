@@ -21,7 +21,7 @@ export default function Dashboard() {
   return (
     <main className="quiz-page">
       <div className="quiz-shell">
-        <div className="quiz-topline"><Sparkles className="quiz-brand-mark" size={17} aria-hidden="true" /><span>QUICKQUEST</span></div>
+        <div className="quiz-topline"><Sparkles className="quiz-brand-mark" size={17} aria-hidden="true" /><span>TRIVIAFERN</span></div>
         <Round />
         <DashboardCard className="quiz-card">
           {isDone ? <Message score={score} /> : <Question />}
